@@ -50,6 +50,7 @@ let big : bigint = 100n;
 
 console.log(big)*/
 
+/*   {symbol}
 const uniqueKey : symbol = Symbol('description');
 
 const obj = {
@@ -57,4 +58,10 @@ const obj = {
     [uniqueKey]: 'this is a uniqu propertie'
 };
 
-console.log(obj[uniqueKey]);
+console.log(obj[uniqueKey]);*/
+
+function add(a: number ,b: number){
+    return a+b;
+}
+
+add(10, 10);
